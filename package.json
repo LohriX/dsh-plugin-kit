@@ -1,17 +1,17 @@
-{
-  "name": "dsh-plugin-kit",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
-  "description": "DSH 插件宿主半边小工具：JSON 状态文件、带鉴权的 JSON 路由、请求体读取。",
-  "main": "kit.js",
-  "exports": {
-    ".": "./kit.js"
-  },
-  "files": [
-    "kit.js",
-    "sync.mjs",
-    "README.md"
-  ],
-  "license": "MIT"
+﻿{
+    "name":  "@lohrix/dsh-plugin-kit",
+    "version":  "0.1.0",
+    "private":  true,
+    "type":  "module",
+    "description":  "DSH 插件宿主半边小工具：JSON 状态文件、带鉴权的 JSON 路由、请求体读取。",
+    "main":  "kit.js",
+    "exports":  {
+                    ".":  "./kit.js"
+                },
+    "files":  [
+                  "kit.js",
+                  "sync.mjs",
+                  "README.md"
+              ],
+    "license":  "MIT"
 }
